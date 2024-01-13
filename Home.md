@@ -11,10 +11,10 @@ der Aufgaben des FLL Wettbewerbes. Dieses Programm wurde von dem Team 2023 ins L
 ## Richtige Programm Nutzung / Guide
 
 
-## GUI Code
+## GUI
 
 
-## CLI Code
+## CLI
 
 
 ## [[Dijkstra Algorithmus|Dijkstra]]
