@@ -1,6 +1,6 @@
 # Hier ist das Wiki für den Path finding Algorithmus des First Lego League Teams 
 ## Einleitung
-Dieses Programm dient der Findung des schnellsten Weges durch eine GUI(Grafikal User Interface) oder in CLI(Command Line Interface), 
+Dieses Programm dient der Findung des schnellsten Weges durch eine GUI(Graphical user interface) oder in CLI(Command Line Interface), 
 welche die Aufgaben des FLL Wettbewerbes als Input nimmst. Dieses Programm wurde von dem Team 2023 ins Leben gerufen um den schnellsten Weg auszurechen.
 ## Inhalt
 ### 1. Richtige Programm Nutzung
@@ -27,7 +27,7 @@ welche die Aufgaben des FLL Wettbewerbes als Input nimmst. Dieses Programm wurde
 ##### 9. Sie können jederzeit auf back drücken dies führt sie einen Schritt zurück.
 
 
-## [[Grafikal User Interface|GUI]]
+## [[Graphical user interface|GUI]]
 
 
 ## CLI
